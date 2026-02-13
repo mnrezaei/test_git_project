@@ -1,1 +1,2 @@
 this is first file in my project
+thi is second line in a.txt
